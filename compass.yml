@@ -1,0 +1,14 @@
+name: javavscode
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/4abb384b-400a-4dfb-bb35-714e18308de1
+description: Java platform support for Visual Studio Code for full featured Java development (edit-compile-debug & test cycle)
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - language:typescript
+  - source:github
+customFields: null
